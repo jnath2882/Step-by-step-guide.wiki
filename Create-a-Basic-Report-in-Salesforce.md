@@ -22,8 +22,8 @@ To generate insightful reports tailored to your needs, follow the below steps
 * **Grouping:** Drag fields like **Industry** or **Stage** into the grouping area under the **Outline** pane to organize data.
 * **Columns:** Add or remove fields in the **Outline** pane to display only relevant data.
 ### Add a Chart (Optional)
-* To visualize your data, click the **Add Chart** icon above the report preview.******
-* Customize the chart type and settings as needed.****
+* To visualize your data, click the **Add Chart** icon above the report preview.
+* Customize the chart type and settings as needed.
 ### Save and Run the Report
 * Click **Save & Run**.
 * Provide a **Report Name** (example: "Opportunity Stages") and a **Report Description** on the **Save Report** menu.
